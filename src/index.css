@@ -1,0 +1,23 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid black;
+}
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+}
+button{
+    margin-left:200px;
+    background-color:aliceblue;
+
+}
+button:hover{
+    background-color:black;
+    color:white;
+}
+#delete{
+    height:100px;
+    margin-left:170px;
+
+}
